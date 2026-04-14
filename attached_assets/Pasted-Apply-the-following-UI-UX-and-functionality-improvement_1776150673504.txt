@@ -1,0 +1,156 @@
+Apply the following UI/UX and functionality improvements to the existing TengriFlow website.
+
+IMPORTANT:
+Do not rebuild the project. Only apply these targeted fixes and improvements.
+
+---
+
+1. TYPOGRAPHY (MAKE IT MORE PROFESSIONAL)
+
+- Replace current font with a more modern, clean, slightly bold system font
+
+Use:
+
+- font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+
+- Headings:
+  
+  - bold (600–700 weight)
+  - clean spacing
+
+- Body text:
+  
+  - medium weight (400–500)
+
+Goal:
+Make typography feel similar to modern iOS / Apple-style interfaces.
+
+---
+
+2. HEATMAP FIX (CRITICAL)
+
+Fix the heatmap so it is:
+
+- always visible
+- stable (no flickering)
+- lightweight
+
+Implementation:
+
+- use mock/static data points if needed
+- render smooth gradient overlay (green → yellow → red)
+- avoid large circles or heavy elements
+- use soft blur for a clean look
+
+IMPORTANT:
+Prioritize visual clarity over technical complexity.
+
+---
+
+3. BACKGROUND IMPROVEMENT
+
+Make the background:
+
+- more visually rich but still minimal
+
+Use:
+
+- soft green gradient
+- subtle abstract shapes (blurred blobs, light gradients)
+- very low opacity patterns
+
+Avoid:
+
+- noise
+- clutter
+- dark heavy colors
+
+---
+
+4. REMOVE MASCOT FROM HOME PAGE
+
+- Remove the lynx mascot from the main (landing) page completely
+
+- Keep the mascot ONLY in:
+  
+  - Chat page
+
+Home page should feel:
+
+- clean
+- aesthetic
+- more premium
+
+---
+
+5. HOME PAGE CONTENT (IMPORTANT CHANGE)
+
+Update landing page:
+
+- Reduce UI explanations
+- Increase visual storytelling
+
+Add:
+
+- Large, high-quality photos of Kyrgyzstan:
+  - mountains
+  - Issyk-Kul
+  - nature
+  - culture
+
+Layout:
+
+- image-driven sections
+- minimal text
+- short, strong headlines
+
+Goal:
+Make the page feel emotional and immersive, not technical.
+
+---
+
+6. FULL LANGUAGE SYSTEM (EN / RU / KG)
+
+Implement full multilingual support:
+
+Languages:
+
+- English
+- Russian
+- Kyrgyz
+
+Requirements:
+
+- language switcher in navbar
+- instant switching (no reload)
+- ALL text must be translated:
+  - buttons
+  - headings
+  - chat UI
+  - labels
+
+Use:
+
+- dictionary-based translation system
+
+---
+
+7. GENERAL POLISH
+
+- Keep layout desktop-first
+- Improve spacing consistency
+- Ensure all buttons work correctly
+- Smooth hover animations
+- Maintain clean, startup-level design
+
+---
+
+GOAL:
+
+Refine the website into a clean, premium, visually engaging product that:
+
+- looks modern and professional
+- uses strong typography
+- has a working, clear heatmap
+- focuses on visuals and experience
+- supports 3 languages fully

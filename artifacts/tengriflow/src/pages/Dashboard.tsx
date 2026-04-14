@@ -38,11 +38,11 @@ export default function Dashboard() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
           <div>
-            <span className="text-xs font-bold text-primary tracking-widest uppercase mb-2 block">Dashboard</span>
-            <h1 className="font-serif text-3xl md:text-4xl font-bold">Your Impact Dashboard</h1>
-            <p className="text-muted-foreground mt-2 max-w-xl">Balance, spending history, and flow analytics — all in one place.</p>
+            <span className="text-xs font-bold text-primary tracking-widest uppercase mb-2 block">DASHBOARD</span>
+            <h1 className="text-3xl md:text-4xl font-bold" style={{ fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" }}>{t('dashboard.title')}</h1>
+            <p className="text-muted-foreground mt-2 max-w-xl">{t('dashboard.subtitle')}</p>
           </div>
-          <Button className="shrink-0 rounded-full px-6">Add Funds</Button>
+          <Button className="shrink-0 rounded-full px-6">{t('common.addFunds')}</Button>
         </div>
 
         {/* Stats Row */}
