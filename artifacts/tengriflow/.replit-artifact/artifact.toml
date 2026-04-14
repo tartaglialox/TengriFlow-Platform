@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "TengriFlow"
+version = "1.0.0"
+id = "artifacts/tengriflow"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25836
+
+[services.development]
+run = "pnpm --filter @workspace/tengriflow run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/tengriflow", "run", "build" ]
+publicDir = "artifacts/tengriflow/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25836"
+BASE_PATH = "/"

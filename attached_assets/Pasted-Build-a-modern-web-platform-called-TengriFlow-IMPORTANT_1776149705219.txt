@@ -1,0 +1,296 @@
+Build a modern web platform called “TengriFlow”.
+
+IMPORTANT:
+This is NOT a mobile app.
+Do NOT use any app-like patterns.
+
+This must be a clean, desktop-first website with proper structure, navigation, and sections.
+
+---
+
+CORE IDEA:
+
+TengriFlow is a smart tourism website for Kyrgyzstan that:
+
+- helps tourists avoid crowded places using a heatmap
+- provides smart routes between locations
+- promotes local businesses
+- shows how tourist spending impacts the local economy
+- includes an AI local guide (Tengri)
+
+---
+
+WEBSITE STRUCTURE:
+
+Create a proper multi-page website:
+
+1. Home (Landing page)
+2. Map
+3. Chat
+4. Dashboard
+
+---
+
+HOME PAGE (MAKE IT VISUALLY IMPRESSIVE):
+
+Top Navbar:
+
+- Logo: TengriFlow
+- Menu:
+  - Features
+  - Map
+  - Chat
+  - Dashboard
+- Language switcher (EN / RU / KG)
+
+Hero Section:
+
+- Left side:
+  Title:
+  “Travel Kyrgyzstan smarter”
+  Subtitle:
+  “Avoid crowds. Discover hidden places. Support local.”
+  Buttons:
+  
+  - Explore Map
+  - Start Chat
+
+- Right side:
+  Mascot Tengri (lynx, SVG, aesthetic and clean)
+
+Background:
+
+- soft green gradient
+- subtle abstract shapes (blurred blobs, smooth light effects)
+
+---
+
+FEATURES SECTION:
+
+Create modern feature cards:
+
+- Smart Routes
+- Crowd Heatmap
+- AI Local Guide
+- Local Impact Tracking
+- Hidden Gems
+- Easy Booking
+
+Each card:
+
+- icon
+- short text
+- optional image
+
+---
+
+MAP PAGE (CORE FEATURE):
+
+- Use a stable map (Leaflet or similar)
+- Place it inside a centered container
+
+Locations:
+
+- Bishkek
+- Issyk-Kul
+- Karakol
+- Ala-Archa
+- Osh
+
+---
+
+HEATMAP:
+
+- smooth gradient overlay
+- colors:
+  green → yellow → red
+- slightly blurred and elegant
+- clearly visible at all times
+
+---
+
+SMART ROUTE:
+
+- Input fields:
+  Point A and Point B
+
+- Show route:
+  
+  - clean path line
+  - realistic shape (or simulated if needed)
+
+- Include:
+  start marker
+  destination marker
+
+Add text:
+“This route avoids crowded areas and supports local businesses”
+
+---
+
+LOCATION DETAILS:
+
+When clicking on a place:
+
+- show a card with:
+  - image
+  - name
+  - short description
+  - “Book now” button
+
+---
+
+CHAT PAGE:
+
+- Clean chat interface (centered panel)
+- Message bubbles
+- Input field
+
+Features:
+
+- chat history persists
+- responses feel like a local guide
+- suggests places
+
+When suggesting places:
+
+- show 1–2 images
+
+---
+
+MASCOT (TENGRI):
+
+- Inline SVG (NOT image)
+
+- Style:
+  
+  - soft
+  - rounded
+  - semi-illustration
+  - clean
+
+- Appearance:
+  
+  - lynx with subtle spots
+  - green eyes with highlights
+  - calm and friendly expression
+
+- Add:
+  Kyrgyz ak kalpak (minimal and clean)
+
+- Animation:
+  
+  - blinking
+  - slight floating
+
+---
+
+DASHBOARD PAGE:
+
+Split layout:
+
+LEFT:
+
+- total spent
+
+- remaining balance
+
+- text:
+  “You supported local businesses”
+
+- add progress bar
+
+RIGHT:
+
+- analytics:
+  - most visited locations
+  - least visited
+  - average spending
+
+Use simple charts or cards.
+
+---
+
+HIDDEN GEMS FEATURE:
+
+- toggle switch
+- when enabled:
+  - show less crowded locations
+  - suggest alternative routes
+
+---
+
+BOOKING FEATURE (SIMPLE):
+
+- button: “Book now”
+
+- opens modal:
+  
+  - date
+  - number of people
+
+- simulate confirmation (no backend required)
+
+---
+
+LANGUAGES:
+
+Support:
+
+- English
+- Russian
+- Kyrgyz
+
+Requirements:
+
+- instant switching
+- all text updates
+- no reload
+
+---
+
+PHOTOS:
+
+Use images across the website:
+
+- map locations
+- chat suggestions
+- feature cards
+
+Use placeholder images if needed.
+
+---
+
+DESIGN SYSTEM:
+
+- desktop-first layout
+- max width: 1100–1200px
+- centered content
+- grid-based layout
+
+Colors:
+
+- green gradient + white sections
+
+UI:
+
+- rounded cards
+- soft shadows
+- clean spacing
+
+Typography:
+
+- modern
+- readable
+- strong hierarchy
+
+---
+
+FINAL GOAL:
+
+A clean, beautiful, interactive website that:
+
+- looks like a real startup product
+- clearly explains the idea
+- demonstrates all features
+- is ready to present to judges or users
