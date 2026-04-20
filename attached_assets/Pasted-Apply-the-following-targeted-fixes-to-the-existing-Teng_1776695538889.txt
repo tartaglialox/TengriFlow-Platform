@@ -1,0 +1,160 @@
+Apply the following targeted fixes to the existing TengriFlow website.
+
+IMPORTANT:
+
+- Do NOT rebuild the project
+- Do NOT add new complex features
+- Focus on stability, UI polish, and MVP readiness
+- Keep implementation lightweight
+
+---
+
+1. COLOR ADJUSTMENT
+
+- Make the green color slightly lighter and brighter
+
+Use something like:
+
+- primary green: #34D399 or similar
+- keep it soft, modern, not neon
+
+Apply consistently to:
+
+- buttons
+- highlights
+- accents
+
+---
+
+2. MOBILE NAVIGATION FIX (CRITICAL)
+
+Problem:
+Navigation does not work on mobile devices.
+
+Fix:
+
+- Add a responsive navbar
+
+- On desktop:
+  
+  - show full menu (Features | Map | Chat | Dashboard)
+
+- On mobile:
+  
+  - add hamburger menu (top right)
+  - toggle open/close
+  - menu items must be clickable
+
+Ensure:
+
+- navigation works on all screen sizes
+- each button correctly routes to its page
+
+---
+
+3. HEATMAP STABILITY
+
+- Ensure heatmap is always visible and not flickering
+
+Implementation:
+
+- use simple mock data points
+- render smooth gradient (green → yellow → red)
+- avoid heavy calculations
+
+Goal:
+
+- visually clear
+- lightweight
+- stable
+
+---
+
+4. BACKGROUND IMPROVEMENT
+
+- Keep minimal style but slightly more visual
+
+Add:
+
+- soft green gradient
+- subtle blurred shapes
+
+Avoid:
+
+- clutter
+- heavy effects
+
+---
+
+5. HOME PAGE UPDATE
+
+- Remove mascot from home page
+
+- Keep it only in Chat
+
+- Add more photos:
+  
+  - mountains
+  - Issyk-Kul
+  - nature
+
+- Reduce text
+
+- Focus on visuals + short headlines
+
+---
+
+6. TYPOGRAPHY
+
+Use modern system font:
+
+font-family:
+
+- -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif
+
+Headings:
+
+- bold (600–700)
+
+Text:
+
+- clean and readable
+
+---
+
+7. LANGUAGE SYSTEM
+
+Ensure full translation works:
+
+Languages:
+
+- EN / RU / KG
+
+Requirements:
+
+- instant switching
+- no reload
+- all UI text translated
+
+---
+
+8. MVP READINESS
+
+Ensure:
+
+- all pages open correctly
+- no broken buttons
+- map loads properly
+- chat works (even with simple responses)
+- layout is clean and consistent
+
+---
+
+GOAL:
+
+A clean, stable, lightweight MVP website that:
+
+- works on both desktop and mobile
+- has functional navigation
+- shows a clear heatmap
+- looks modern and professional
